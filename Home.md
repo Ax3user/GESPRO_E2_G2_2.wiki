@@ -119,7 +119,7 @@ Permite comprobar que el backend está funcionando correctamente.
   "assigned": "Opcional"
 }
 
-```yaml
+
 Instalación de dependencias
 pip install flask flask-cors
 
