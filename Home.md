@@ -123,6 +123,8 @@ pip install flask flask-cors
 python app.py
 http://127.0.0.1:5000
 
+```json
+
 ## Conclusión
 
 El desarrollo del proyecto GESPRO permitió al equipo comprender de manera práctica el funcionamiento de una aplicación web basada en una arquitectura cliente-servidor, así como la importancia de la organización, planeación y documentación dentro del desarrollo de software. A través de la implementación de una API REST con Flask y una interfaz web construida con HTML y JavaScript, se logró una comunicación efectiva entre el frontend y el backend.
