@@ -64,4 +64,68 @@ Esta arquitectura permite una clara separación entre la lógica de negocio y la
 
 El proyecto se organiza en tres módulos principales: backend, frontend y documentación.
 
+---
+
+## Backend
+
+El backend está desarrollado en **Python** utilizando **Flask**.
+
+### Archivo principal
+- `app.py`
+
+### Funcionalidades
+- Configuración inicial del servidor Flask
+- Habilitación de CORS con Flask-CORS
+- Persistencia de tareas en memoria
+- Exposición de endpoints REST
+
+### Endpoints implementados
+- `GET /health`
+- `GET /tasks`
+- `POST /tasks`
+
+---
+
+## Frontend
+
+El frontend está desarrollado con **HTML5 y JavaScript puro**.
+
+### Archivo principal
+- `index.html`
+
+### Funcionalidades
+- Formulario para crear tareas
+- Visualización de tareas por estado
+- Comunicación con el backend usando `fetch`
+- Actualización dinámica del tablero de tareas
+
+---
+
+## API REST
+
+### GET /health
+Permite comprobar que el backend está funcionando correctamente.
+
+**Respuesta ejemplo:**
+```json
+{
+  "status": "ok",
+  "message": "Backend running",
+  "tasks_count": 3
+}
+{
+  "title": "Nueva tarea",
+  "status": "TODO",
+  "assigned": "Opcional"
+}
+pip install flask flask-cors
+python app.py
+
+http://127.0.0.1:5000
+
+---
+
+
+
+
 
