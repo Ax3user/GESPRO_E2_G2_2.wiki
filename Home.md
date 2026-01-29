@@ -119,7 +119,7 @@ Permite comprobar que el backend está funcionando correctamente.
   "assigned": "Opcional"
 }
 
-
+```
 Instalación de dependencias
 pip install flask flask-cors
 
@@ -128,6 +128,7 @@ python app.py
 
 Dirección de ejecución
 http://127.0.0.1:5000
+
 
 
 
