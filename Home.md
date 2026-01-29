@@ -120,6 +120,12 @@ Permite comprobar que el backend está funcionando correctamente.
 }
 
 
+---
+
+## 🧠 Regla de oro (para que no vuelva a pasar)
+
+1. Cada bloque se abre con  
+
 Instalación de dependencias
 pip install flask flask-cors
 
