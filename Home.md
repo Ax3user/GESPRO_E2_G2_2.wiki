@@ -107,6 +107,7 @@ El frontend está desarrollado con **HTML5 y JavaScript puro**.
 Permite comprobar que el backend está funcionando correctamente.
 
 **Respuesta ejemplo:**
+
 ```json
 {
   "status": "ok",
@@ -120,10 +121,7 @@ Permite comprobar que el backend está funcionando correctamente.
 }
 pip install flask flask-cors
 python app.py
-
 http://127.0.0.1:5000
-
----
 
 ## Conclusión
 
@@ -132,7 +130,6 @@ El desarrollo del proyecto GESPRO permitió al equipo comprender de manera prác
 El trabajo se organizó siguiendo una metodología ágil basada en SCRUM, dividiendo el desarrollo en cinco sprints claramente definidos. En el **Sprint 1**, el equipo se familiarizó con las herramientas de trabajo, incluyendo GitHub, Visual Studio Code y los conceptos básicos de control de versiones. Durante el **Sprint 2**, se generó un proyecto prototipo inicial, estableciendo la estructura general de la página web y del repositorio en GitHub. En el **Sprint 3**, se inició el diseño web oficial y la implementación de funcionalidades clave, aplicando de manera más formal la metodología SCRUM. Posteriormente, en el **Sprint 4**, se enfocó el esfuerzo en la corrección de errores, mejoras al sistema y la creación de la documentación técnica y la Wiki del proyecto. Finalmente, en el **Sprint 5**, se realizó la presentación final, integrando todo el trabajo desarrollado y comunicando los resultados obtenidos.
 
 Este enfoque por sprints permitió un desarrollo progresivo y ordenado, facilitando la detección temprana de errores, la mejora continua y una mejor comprensión del flujo completo de desarrollo. En conjunto, el proyecto GESPRO cumplió su objetivo principal al servir como una introducción sólida al desarrollo de aplicaciones web, al trabajo colaborativo y al uso de metodologías ágiles en un entorno académico.
-
 
 
 
