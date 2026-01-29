@@ -107,8 +107,6 @@ El frontend está desarrollado con **HTML5 y JavaScript puro**.
 Permite comprobar que el backend está funcionando correctamente.
 
 **Respuesta ejemplo:**
-
-```json
 {
   "status": "ok",
   "message": "Backend running",
@@ -123,7 +121,6 @@ pip install flask flask-cors
 python app.py
 http://127.0.0.1:5000
 
-```json
 
 ## Conclusión
 
