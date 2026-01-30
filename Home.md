@@ -1,5 +1,6 @@
 
 # **GESPRO – Gestor de Tareas**
+Autores: Jessica Juaristi, Jimena Sandoval, Álvaro Mardóniz, Carlos Herrera, Emmanuel Salazar
 
 Bienvenido a la Wiki del proyecto **GESPRO**, un gestor de tareas desarrollado como práctica académica para comprender:
 
